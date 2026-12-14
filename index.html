@@ -3,33 +3,38 @@
   <head>
     <meta charset="utf-8" />
     <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <!-- viewport-fit=cover: use the whole screen and report the status bar and
+         home bar sizes, so the app can keep its content clear of both. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <!-- Home Screen web app on iPhone: full screen, status bar drawn over the
+         app's purple header (the app adds room for it). -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Gas Prices" />
+    <meta name="theme-color" content="#4F46E5" />
     <title>Gas Price Finder</title>
-    <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
     <style id="expo-reset">
-      /* These styles make the body full-height */
       html,
       body {
         height: 100%;
-      }
-      /* These styles disable body scrolling if you are using <ScrollView> */
-      body {
+        margin: 0;
         overflow: hidden;
+        overscroll-behavior: none;
+        background: #4f46e5;
       }
-      /* These styles make the root element full-height */
       #root {
+        position: fixed;
+        inset: 0;
         display: flex;
-        height: 100%;
         flex: 1;
       }
     </style>
   </head>
 
   <body>
-    <!-- Use static rendering with Expo Router to support running without JavaScript. -->
-    <noscript> You need to enable JavaScript to run this app. </noscript>
-    <!-- The root element for your Expo app. -->
+    <noscript>You need to enable JavaScript to run this app.</noscript>
     <div id="root"></div>
-  <script src="/_expo/static/js/web/index-4fbf1753fea9e3dd0916a46e515733fd.js" defer></script>
+  <script src="/_expo/static/js/web/index-7242b27e61cf11e3c458d79a82185481.js" defer></script>
 </body>
 </html>
